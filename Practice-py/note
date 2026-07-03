@@ -1,0 +1,51 @@
+Python example code 
+
+name = "both" string name
+age = 22 int "integer" ចំនួនលេខគត់
+height = 1.70 float ចំនួនលេខក្បៀស
+is_student = True boolean ប្រភេទតក្កវិជ្ជា
+
+#English"Variable is a name of a variable. It is used to store a value in a memory location. It is a reference to a memory location. It is a container for a value."
+# KH "អថេរ​ គឺជា​ (ឈ្មោះ)​​ របស់អថេរមួយដែលត្រូវបានបង្កើតឡើង ដើម្បីរក្សាទុកព័ត៏មាន ឬ​ ទិន្នន័យនៅក្នុងអង្គចងចាំ"
+
+Variable example code 
+
+x = 10
+y = 10
+
+print (x+y)
+
+Python Operator(ប្រមាណសញ្ញា) គឺជាអ្នកដែលប្រាប់ឲ្យComputer ធ្វើសកម្មភាពអ្វីមួយទៅលើទិន្នន័យ ឬ​ អថេររបស់យើង។​
+យើងអាចបែងចែកវាជាក្រុមធំៗ (+ - * / "% ចែកយកសំណល់ Modulus" ** ស្វ័យគុណ Exponent)
+
+Example 
+"%" 10 % 3 = 1
+"**" 5 ** 2 = 25
+
+Comparison Operator ប្រមាណសញ្ញាប្រៀបធៀប (Comparison/Relational Operator) 
+ត្រូវបានប្រើប្រាស់ដើម្បីប្រៀបធៀបតម្លៃពីរ។​ 
+លទ្ធផលដែលទទួលបាននឹងបង្ហាញជាតម្លៃ (Boolean) គឺ​ True ឬ False.
+
+Example: 
+"== 'Equal' "               ​ស្មើ               10 == 10 = True
+"!= 'Not Equal' "          មិនស្មើ             10 != 10 = False
+"> 'Greater than' "        ធំជាង             10 > 10 = False
+"< 'Less than' "           តូចជាង            10 < 10 = False
+">= 'Greater than or equal to' "  ធំជាងឬស្មើ  10 >= 10 = True
+"<= 'Less than or equal to ' " តូចជាងឬស្មើ  10 <= 10 = True
+
+
+Logical Operators(ប្រមាណសញ្ញាតក្កវិទ្យា) ប្រើសម្រាប់បន្សំលក្ខខណ្ឌច្រើនមិនស្មើគ្នា។
+Example: 
+"and និង": លុះត្រាតែពិតទាំងសងខាង ទើបលទ្ធផលចេញ True. 
+"or ឬ": ឲ្យតែមានម្ខាងពិតនោះលទ្ធផលចេញ​ True.
+"not មិន": ប្ដូរពីពិត ទៅជាមិនពិត ឬ ផ្ទុយមកវិញ។
+
+input is a function មួយដែលអនុញ្ញាតឲ្យកម្មវិធី ៉"និយាយ" ជាមួយមនុស្ស​ ដែលអនុញ្ញាតឲ្យបន្ចូលទិន្នន័យនៅក្នុងកម្មវិធី ទើបបន្តទៅមុខទៀត។
+
+variable_name = input("បន្ចូលទិន្នន័យនៅក្នុងកម្មវិធី")
+
+#loop រង្វិលជុំ​ ដំណើរការម្ដងហើយៗទៀត
+loop has 2
+for loop រង្វិលជុំកំណត់ចំនួនដង
+while loop រង្វិលជុំកំណត់ពេលវេលា។

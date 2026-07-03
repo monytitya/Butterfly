@@ -1,0 +1,19 @@
+(OOP Object-Oriented Programming) 
+គឺជា programming concept មួយនៅក្នុង Python ដែលផ្អែកលើ Object និង Class 
+ដែលអាចយកcode ចាស់មកយកបញ្ចូលបាន​​ វាជួយឲ្យcode មានរបៀបរៀបរយ
+can reuse 
+1.Encapsulation លាក់​ data ខាងក្នុង class "Private data"
+2.Inheritance Class ដែលផ្ដល់លក្ខណៈ = Parent (Base Class)
+            Class ដែលទទួលលក្ខណៈ = Child (Derived Class)
+3.Polymorphism Function ឬ Method ឈ្មោះ1 ឬក៏មនុស្សម្នាក់ ប៉ុន្តែអាចធ្វើការបានខុសគ្នា
+4.Abstraction លាក់លម្អិតខាងក្នុង (implementation details)ហើយបង្ហាញតែអ្វីដែលចាំបាច់ឲ្យអ្នកប្រើ
+👉 អ្នកប្រើដឹងតែ “របៀបប្រើ”
+👉 មិនចាំបាច់ដឹង “របៀបដំណើរការខាងក្នុង”
+Meaning :class "Blueprint/គំរូ" and object"វត្ថុដែលបង្កើតចេញពី class"
+class = គឺជាគំរូ​សម្រាប់បង្កើត object
+Attribute (Property/Vaiable) ទិន្នន័យ​ ឬ លក្ខណ
+Method(funtion) មុខងារ ឬ សកម្មភាព 
+function in call is call Method 
+📌 __init__() គឺជា constructor 
+📌 self តំណាងឲ្យ object ខ្លួនឯង 
+

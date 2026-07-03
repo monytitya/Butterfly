@@ -1,0 +1,79 @@
+1.Nested for loop គឺជាអ្វី?
+
+Nested for loop មានន័យថា
+👉 for loop មួយ ស្ថិតនៅខាងក្នុង for loop មួយទៀត
+for ខាងក្រៅ (outer loop) = គ្រប់គ្រងវដ្តធំ
+for ខាងក្នុង (inner loop) = ដំណើរការក្នុងមួយវដ្តរបស់ loop ខាងក្រៅ
+
+nested loop ប្រើសម្រាប់អ្វី?
+
+✅ បោះពុម្ព pattern
+✅ តារាងគុណ
+✅ Grid / Table
+✅ Data 2D (row × column)
+
+start	ចាប់ផ្ដើមពីលេខណា
+stop	បញ្ចប់ពីលេខណា example: start from 1 stop 5 បញ្ឈប់មុនលេខ5 total: 1234
+step	លោតប៉ុន្មានម្តង "Example: range(start =10, stop = 2 បញ្ឈប់មុនលេខ1 , step = -2 ថយក្រោយ2ម្ដង )"
+
+2.range(len()) ប្រើនៅពេលណា?
+
+👉 ប្រើ នៅពេលយើងចង់បាន “index (លេខលំដាប់)” និង “value (តម្លៃ)” ពី list ក្នុងពេលតែមួយ
+i = index
+v = value
+
+Syntax
+while condition:
+    code here
+    ដំណើរដរាបណា condition នៅតែ True!!
+⚠️ ចំណាំសំខាន់ (គួរចងចាំ)
+
+❗ ក្នុង while loop
+👉 ត្រូវ update variable មុន continue
+
+❌ ខុស (infinite loop):
+
+i = 0
+while i < 5:
+    if i == 3:
+        continue
+    i += 1
+    print(i)
+🧠 ប្រៀបធៀប continue vs break
+continue	break
+រំលង iteration នេះ	បញ្ឈប់ loop ទាំងស្រុង
+Loop បន្ត	Loop ឈប់
+🔑 សង្ខេបខ្លីៗ
+
+continue = រំលង code ខាងក្រោម
+
+Loop មិនឈប់
+
+ត្រឡប់ទៅ check condition វិញ
+
+"Tip ចាំចិត្ត
+
+for loop → ដឹងចំនួនដងច្បាស់
+
+while loop → អាស្រ័យលក្ខខណ្ឌ
+while loop = ធ្វើរហូតដល់ condition ក្លាយជាfalse
+if condition = True it work. if condition false it stop
+
+| for          | while             |
+| ------------ | ----------------- |
+| ដឹងចំនួនរត់  | មិនច្បាស់ចំនួនរត់ |
+| ប្រើ range() | ប្រើ condition    |
+
+nested loop → រូបរាង, តារាង, pattern"
+
+for j in range(i)
+
+ បើ i = 1 → j រត់ 1 ដង
+
+ បើ i = 2 → j រត់ 2 ដង
+
+ បើ i = 3 → j រត់ 3 ដង
+
+ បើ i = 4 → j រត់ 4 ដង
+
+👉 ដូច្នេះវាបោះពុម្ពលេខ i ចំនួន i ដង
